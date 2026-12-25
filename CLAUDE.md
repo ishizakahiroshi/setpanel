@@ -16,9 +16,6 @@ setpanel の宣伝は **note 一本でゆるく運用** する。
 
 | 素材 | パス・URL |
 |---|---|
-| 混在グリッドのスクショ(メイン) | `marketing/main.png` |
-| 6 ペイン PowerShell スクショ | `marketing/pwsh.png` |
-| 対話メニュー画面のスクショ | `marketing/pwsh_bash.png` |
 | デモ動画(ローカル) | `marketing/setpanel-demo.mp4` |
 | デモ動画(YouTube) | https://www.youtube.com/watch?v=b2upoiAN5Ws |
 | 初稿 note 記事(2026-05-16) | https://note.com/ishizakahiroshi/n/n3ce36650f015 |
